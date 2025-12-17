@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدارس جدارس الذكر النموذجية</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            min-height: 100vh;
+        }
+        
+        .navbar {
+            background: white;
+            padding: 15px 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .logo-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+        
+        .nav-link {
+            color: #333;
+            text-decoration: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+        
+        .nav-link:hover {
+            background: #f5f5f5;
+        }
+        
+        .hero {
+            text-align: center;
+            color: white;
+            padding: 100px 20px;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            max-width: 600px;
+            margin: 0 auto 40px;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: white;
+            color: #667eea;
+            border: none;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .feature-card {
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .feature-icon {
+            font-size: 50px;
+            color: #667eea;
+            margin-bottom: 20px;
+        }
+        
+        footer {
+            background: rgba(0,0,0,0.8);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 80px;
+        }
+        
+        /* صندوق تسجيل الدخول */
+        .auth-box {
+            background: white;
+            max-width: 400px;
+            margin: 100px auto;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        .auth-box h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #333;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            color: #666;
+        }
+        
+        .form-group input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+        
+        .btn-block {
+            width: 100%;
+            margin-top: 20px;
+        }
+        
+        .error-message {
+            background: #ffebee;
+            color: #c62828;
+            padding: 10px;
+            border-radius: 5px;
+            margin-top: 15px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <div class="logo-icon">ج</div>
+            <div class="logo-text">
+                <h2 style="margin: 0">مدارس جدارس الذكر النموذجية</h2>
+                <small style="color: #666">AL-Thiker AL-Namothajiyah International Schools</small>
+            </div>
+        </div>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link">الرئيسية</a>
+            <a href="exam.html" class="nav-link">الاختبارات</a>
+            <a href="admin.html" class="nav-link">لوحة التحكم</a>
+            <a href="login.html" class="nav-link btn" style="background: #667eea; color: white">تسجيل الدخول</a>
+        </div>
+    </nav>
+    
+    <section class="hero">
+        <h1>بنوك أسئلة القدرات اللفظية والكمية</h1>
+        <p>مرحباً بكم في المنصة التعليمية المتكاملة لمدارس جدارس الذكر النموذجية والعالمية. نقدم لكم أفضل مصادر التدريب لاختبارات القدرات.</p>
+        <a href="login.html" class="btn">ابدأ التعلم الآن</a>
+    </section>
+    
+    <section class="features">
+        <div class="feature-card">
+            <div class="feature-icon">
+                <i class="fas fa-file-pdf"></i>
+            </div>
+            <h3>بنوك الأسئلة</h3>
+            <p>مجموعة شاملة من بنوك الأسئلة PDF للقدرات اللفظية والكمية مع الحلول التفصيلية</p>
+        </div>
+        
+        <div class="feature-card">
+            <div class="feature-icon">
+                <i class="fas fa-graduation-cap"></i>
+            </div>
+            <h3>اختبارات إلكترونية</h3>
+            <p>اختبر قدراتك مع اختبارات إلكترونية تفاعلية مع تصحيح فوري وتحليل النتائج</p>
+        </div>
+        
+        <div class="feature-card">
+            <div class="feature-icon">
+                <i class="fas fa-chart-line"></i>
+            </div>
+            <h3>تتبع التقدم</h3>
+            <p>تابع تقدمك الدراسي ورصد نتائجك وتحسين أدائك بناءً على التقارير التفصيلية</p>
+        </div>
+    </section>
+    
+    <footer>
+        <p>© 2023 مدارس جدارس الذكر النموذجية والعالمية. جميع الحقوق محفوظة.</p>
+        <p>تواصل معنا: info@althiker.edu.sa | هاتف: 0112345678</p>
+    </footer>
+    
+    <script>
+        // نظام مصادقة بسيط
+        const auth = {
+            user: JSON.parse(localStorage.getItem('user')) || null,
+            
+            login: async function(username, password) {
+                try {
+                    const response = await fetch('/api/login', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ username, password })
+                    });
+                    
+                    const data = await response.json();
+                    
+                    if (data.success) {
+                        this.user = data.user;
+                        localStorage.setItem('user', JSON.stringify(data.user));
+                        return { success: true, user: data.user };
+                    } else {
+                        return { success: false, error: data.error };
+                    }
+                } catch (error) {
+                    return { success: false, error: 'تعذر الاتصال بالخادم' };
+                }
+            },
+            
+            logout: function() {
+                this.user = null;
+                localStorage.removeItem('user');
+                window.location.href = 'index.html';
+            },
+            
+            isAuthenticated: function() {
+                return this.user !== null;
+            }
+        };
+        
+        // تحديث الواجهة بناءً على حالة الدخول
+        function updateUI() {
+            const user = auth.user;
+            
+            if (user) {
+                // تحديث الروابط
+                const navLinks = document.querySelector('.nav-links');
+                navLinks.innerHTML = `
+                    <span style="color: #667eea; font-weight: bold">مرحباً ${user.name}</span>
+                    <a href="index.html" class="nav-link">الرئيسية</a>
+                    <a href="exam.html" class="nav-link">الاختبارات</a>
+                    ${user.role === 'admin' || user.role === 'teacher' ? 
+                      '<a href="admin.html" class="nav-link">لوحة التحكم</a>' : ''}
+                    <button onclick="auth.logout()" class="btn" style="background: #e74c3c; color: white">
+                        تسجيل الخروج
+                    </button>
+                `;
+            }
+        }
+        
+        // تحديث الواجهة عند تحميل الصفحة
+        document.addEventListener('DOMContentLoaded', updateUI);
+    </script>
+</body>
+</html>
